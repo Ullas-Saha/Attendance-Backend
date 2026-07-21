@@ -1,0 +1,1 @@
+ALTER TABLE "attendance_sessions" RENAME COLUMN "date" TO "created_at";
